@@ -1,0 +1,435 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &-8489165330076704081
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: TextMeshPro/Sprite
+  m_Shader: {fileID: 4800000, guid: cf81c85f95fe47e1a27f6ae460cf182c, type: 3}
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _MainTex:
+        m_Texture: {fileID: 2800000, guid: 555cd7b217a57ea4da0b794e802171ed, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _ColorMask: 15
+    - _CullMode: 0
+    - _Stencil: 0
+    - _StencilComp: 8
+    - _StencilOp: 0
+    - _StencilReadMask: 255
+    - _StencilWriteMask: 255
+    - _UseUIAlphaClip: 0
+    m_Colors:
+    - _ClipRect: {r: -32767, g: -32767, b: 32767, a: 32767}
+    - _Color: {r: 1, g: 1, b: 1, a: 1}
+  m_BuildTextureStacks: []
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 84a92b25f83d49b9bc132d206b370281, type: 3}
+  m_Name: lesson2
+  m_EditorClassIdentifier: 
+  hashCode: 2692552
+  material: {fileID: -8489165330076704081}
+  materialHashCode: 0
+  m_Version: 1.1.0
+  m_FaceInfo:
+    m_FaceIndex: 0
+    m_FamilyName: 
+    m_StyleName: 
+    m_PointSize: 0
+    m_Scale: 0
+    m_UnitsPerEM: 0
+    m_LineHeight: 0
+    m_AscentLine: 0
+    m_CapLine: 0
+    m_MeanLine: 0
+    m_Baseline: 0
+    m_DescentLine: 0
+    m_SuperscriptOffset: 0
+    m_SuperscriptSize: 0
+    m_SubscriptOffset: 0
+    m_SubscriptSize: 0
+    m_UnderlineOffset: 0
+    m_UnderlineThickness: 0
+    m_StrikethroughOffset: 0
+    m_StrikethroughThickness: 0
+    m_TabWidth: 0
+  spriteSheet: {fileID: 2800000, guid: 555cd7b217a57ea4da0b794e802171ed, type: 3}
+  m_SpriteCharacterTable:
+  - m_ElementType: 2
+    m_Unicode: 65534
+    m_GlyphIndex: 0
+    m_Scale: 1
+    m_Name: Les2_0
+    m_HashCode: -1362779833
+  - m_ElementType: 2
+    m_Unicode: 65534
+    m_GlyphIndex: 1
+    m_Scale: 1
+    m_Name: Les2_1
+    m_HashCode: -1362779834
+  - m_ElementType: 2
+    m_Unicode: 65534
+    m_GlyphIndex: 2
+    m_Scale: 1
+    m_Name: Les2_2
+    m_HashCode: -1362779835
+  - m_ElementType: 2
+    m_Unicode: 65534
+    m_GlyphIndex: 3
+    m_Scale: 1
+    m_Name: Les2_3
+    m_HashCode: -1362779836
+  - m_ElementType: 2
+    m_Unicode: 65534
+    m_GlyphIndex: 4
+    m_Scale: 1
+    m_Name: Les2_4
+    m_HashCode: -1362779837
+  - m_ElementType: 2
+    m_Unicode: 65534
+    m_GlyphIndex: 5
+    m_Scale: 1
+    m_Name: Les2_5
+    m_HashCode: -1362779838
+  - m_ElementType: 2
+    m_Unicode: 65534
+    m_GlyphIndex: 6
+    m_Scale: 1
+    m_Name: Les2_6
+    m_HashCode: -1362779839
+  - m_ElementType: 2
+    m_Unicode: 65534
+    m_GlyphIndex: 7
+    m_Scale: 1
+    m_Name: Les2_7
+    m_HashCode: -1362779840
+  - m_ElementType: 2
+    m_Unicode: 65534
+    m_GlyphIndex: 8
+    m_Scale: 1
+    m_Name: Les2_8
+    m_HashCode: -1362779825
+  - m_ElementType: 2
+    m_Unicode: 65534
+    m_GlyphIndex: 9
+    m_Scale: 1
+    m_Name: Les2_9
+    m_HashCode: -1362779826
+  - m_ElementType: 2
+    m_Unicode: 65534
+    m_GlyphIndex: 10
+    m_Scale: 1
+    m_Name: Les2_10
+    m_HashCode: -2022061514
+  - m_ElementType: 2
+    m_Unicode: 65534
+    m_GlyphIndex: 11
+    m_Scale: 1
+    m_Name: Les2_11
+    m_HashCode: -2022061513
+  - m_ElementType: 2
+    m_Unicode: 65534
+    m_GlyphIndex: 12
+    m_Scale: 1
+    m_Name: Les2_12
+    m_HashCode: -2022061516
+  - m_ElementType: 2
+    m_Unicode: 65534
+    m_GlyphIndex: 13
+    m_Scale: 1
+    m_Name: Les2_13
+    m_HashCode: -2022061515
+  - m_ElementType: 2
+    m_Unicode: 65534
+    m_GlyphIndex: 14
+    m_Scale: 1
+    m_Name: Les2_14
+    m_HashCode: -2022061518
+  - m_ElementType: 2
+    m_Unicode: 65534
+    m_GlyphIndex: 15
+    m_Scale: 1
+    m_Name: Les2_15
+    m_HashCode: -2022061517
+  m_SpriteGlyphTable:
+  - m_Index: 0
+    m_Metrics:
+      m_Width: 459
+      m_Height: 591
+      m_HorizontalBearingX: -0
+      m_HorizontalBearingY: 531.9
+      m_HorizontalAdvance: 459
+    m_GlyphRect:
+      m_X: 25
+      m_Y: 25
+      m_Width: 459
+      m_Height: 591
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+    sprite: {fileID: 7496507753188212953, guid: 555cd7b217a57ea4da0b794e802171ed, type: 3}
+  - m_Index: 1
+    m_Metrics:
+      m_Width: 1062
+      m_Height: 674
+      m_HorizontalBearingX: -0
+      m_HorizontalBearingY: 606.6
+      m_HorizontalAdvance: 1062
+    m_GlyphRect:
+      m_X: 509
+      m_Y: 25
+      m_Width: 1062
+      m_Height: 674
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+    sprite: {fileID: 3490541320831858730, guid: 555cd7b217a57ea4da0b794e802171ed, type: 3}
+  - m_Index: 2
+    m_Metrics:
+      m_Width: 768
+      m_Height: 435
+      m_HorizontalBearingX: -0
+      m_HorizontalBearingY: 391.5
+      m_HorizontalAdvance: 768
+    m_GlyphRect:
+      m_X: 1596
+      m_Y: 25
+      m_Width: 768
+      m_Height: 435
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+    sprite: {fileID: 8900438265526741735, guid: 555cd7b217a57ea4da0b794e802171ed, type: 3}
+  - m_Index: 3
+    m_Metrics:
+      m_Width: 590
+      m_Height: 412
+      m_HorizontalBearingX: -0
+      m_HorizontalBearingY: 370.8
+      m_HorizontalAdvance: 590
+    m_GlyphRect:
+      m_X: 2389
+      m_Y: 25
+      m_Width: 590
+      m_Height: 412
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+    sprite: {fileID: 309627874743762887, guid: 555cd7b217a57ea4da0b794e802171ed, type: 3}
+  - m_Index: 4
+    m_Metrics:
+      m_Width: 387
+      m_Height: 266
+      m_HorizontalBearingX: -0
+      m_HorizontalBearingY: 239.4
+      m_HorizontalAdvance: 387
+    m_GlyphRect:
+      m_X: 3004
+      m_Y: 25
+      m_Width: 387
+      m_Height: 266
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+    sprite: {fileID: -3200662761060738110, guid: 555cd7b217a57ea4da0b794e802171ed, type: 3}
+  - m_Index: 5
+    m_Metrics:
+      m_Width: 1191
+      m_Height: 792
+      m_HorizontalBearingX: -0
+      m_HorizontalBearingY: 712.8
+      m_HorizontalAdvance: 1191
+    m_GlyphRect:
+      m_X: 3416
+      m_Y: 25
+      m_Width: 1191
+      m_Height: 792
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+    sprite: {fileID: 5120476371856601912, guid: 555cd7b217a57ea4da0b794e802171ed, type: 3}
+  - m_Index: 6
+    m_Metrics:
+      m_Width: 844
+      m_Height: 444
+      m_HorizontalBearingX: -0
+      m_HorizontalBearingY: 399.6
+      m_HorizontalAdvance: 844
+    m_GlyphRect:
+      m_X: 4632
+      m_Y: 25
+      m_Width: 844
+      m_Height: 444
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+    sprite: {fileID: -6657024808806280276, guid: 555cd7b217a57ea4da0b794e802171ed, type: 3}
+  - m_Index: 7
+    m_Metrics:
+      m_Width: 494
+      m_Height: 355
+      m_HorizontalBearingX: -0
+      m_HorizontalBearingY: 319.5
+      m_HorizontalAdvance: 494
+    m_GlyphRect:
+      m_X: 5501
+      m_Y: 25
+      m_Width: 494
+      m_Height: 355
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+    sprite: {fileID: 8838283007784283500, guid: 555cd7b217a57ea4da0b794e802171ed, type: 3}
+  - m_Index: 8
+    m_Metrics:
+      m_Width: 496
+      m_Height: 341
+      m_HorizontalBearingX: -0
+      m_HorizontalBearingY: 306.9
+      m_HorizontalAdvance: 496
+    m_GlyphRect:
+      m_X: 6020
+      m_Y: 25
+      m_Width: 496
+      m_Height: 341
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+    sprite: {fileID: -6173898364547441030, guid: 555cd7b217a57ea4da0b794e802171ed, type: 3}
+  - m_Index: 9
+    m_Metrics:
+      m_Width: 493
+      m_Height: 323
+      m_HorizontalBearingX: -0
+      m_HorizontalBearingY: 290.7
+      m_HorizontalAdvance: 493
+    m_GlyphRect:
+      m_X: 6541
+      m_Y: 25
+      m_Width: 493
+      m_Height: 323
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+    sprite: {fileID: 2476799434868114737, guid: 555cd7b217a57ea4da0b794e802171ed, type: 3}
+  - m_Index: 10
+    m_Metrics:
+      m_Width: 1047
+      m_Height: 1756
+      m_HorizontalBearingX: -0
+      m_HorizontalBearingY: 1580.4
+      m_HorizontalAdvance: 1047
+    m_GlyphRect:
+      m_X: 7059
+      m_Y: 25
+      m_Width: 1047
+      m_Height: 1756
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+    sprite: {fileID: -1351247904355245143, guid: 555cd7b217a57ea4da0b794e802171ed, type: 3}
+  - m_Index: 11
+    m_Metrics:
+      m_Width: 538
+      m_Height: 573
+      m_HorizontalBearingX: -0
+      m_HorizontalBearingY: 515.7
+      m_HorizontalAdvance: 538
+    m_GlyphRect:
+      m_X: 8131
+      m_Y: 25
+      m_Width: 538
+      m_Height: 573
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+    sprite: {fileID: 7264791882831881144, guid: 555cd7b217a57ea4da0b794e802171ed, type: 3}
+  - m_Index: 12
+    m_Metrics:
+      m_Width: 1541
+      m_Height: 1147
+      m_HorizontalBearingX: -0
+      m_HorizontalBearingY: 1032.3
+      m_HorizontalAdvance: 1541
+    m_GlyphRect:
+      m_X: 8694
+      m_Y: 25
+      m_Width: 1541
+      m_Height: 1147
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+    sprite: {fileID: 9132183499546632666, guid: 555cd7b217a57ea4da0b794e802171ed, type: 3}
+  - m_Index: 13
+    m_Metrics:
+      m_Width: 294
+      m_Height: 635
+      m_HorizontalBearingX: -0
+      m_HorizontalBearingY: 571.5
+      m_HorizontalAdvance: 294
+    m_GlyphRect:
+      m_X: 10260
+      m_Y: 25
+      m_Width: 294
+      m_Height: 635
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+    sprite: {fileID: 834626454927704373, guid: 555cd7b217a57ea4da0b794e802171ed, type: 3}
+  - m_Index: 14
+    m_Metrics:
+      m_Width: 300
+      m_Height: 635
+      m_HorizontalBearingX: -0
+      m_HorizontalBearingY: 571.5
+      m_HorizontalAdvance: 300
+    m_GlyphRect:
+      m_X: 10579
+      m_Y: 25
+      m_Width: 300
+      m_Height: 635
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+    sprite: {fileID: -8159977925378375971, guid: 555cd7b217a57ea4da0b794e802171ed, type: 3}
+  - m_Index: 15
+    m_Metrics:
+      m_Width: 1598
+      m_Height: 801
+      m_HorizontalBearingX: -0
+      m_HorizontalBearingY: 720.9
+      m_HorizontalAdvance: 1598
+    m_GlyphRect:
+      m_X: 10904
+      m_Y: 25
+      m_Width: 1598
+      m_Height: 801
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+    sprite: {fileID: -8096156772241033592, guid: 555cd7b217a57ea4da0b794e802171ed, type: 3}
+  spriteInfoList: []
+  fallbackSpriteAssets: []

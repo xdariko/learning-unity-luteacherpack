@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "LUTextEditor": {
+      "commandName": "Project",
+      "commandLineArgs": "\"C:\\UnityProjects\\!!LUTeacherPack\\LUCourseMaker\\Assets\\Courses\\Demo Course\\Demo Course.txt\" \"C:\\UnityProjects\\!!LUTeacherPack\\LUCourseMaker\\Assets\\Courses\\Demo Course\\Final Pack\""
+    }
+  }
+}
